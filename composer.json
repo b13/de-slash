@@ -21,7 +21,7 @@
             "extension-key": "de_slash",
             "web-dir": ".Build/Web",
             "app-dir": ".Build",
-            "version": "3.0.1",
+            "version": "3.0.2",
             "Package": {
                 "providesPackages": {}
             }
