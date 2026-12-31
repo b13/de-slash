@@ -2,6 +2,12 @@
     "name": "b13/de-slash",
     "type": "typo3-cms-extension",
     "description": "De-Slash URLs - In case you do not want to havea trailing slash in your URLs, this extension will remove it",
+    "homepage": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=de-slash#de-slash",
+    "support": {
+        "docs": "https://b13.com/typo3-extensions/clean-urls?utm_source=packagist&utm_medium=referral&utm_campaign=de-slash#de-slash",
+        "source": "https://github.com/b13/de-slash",
+        "issues": "https://github.com/b13/de-slash/issues"
+    },
     "keywords": ["seo", "typo3", "trailing slash"],
     "license": "GPL-2.0-or-later",
     "require": {
@@ -15,7 +21,7 @@
             "extension-key": "de_slash",
             "web-dir": ".Build/Web",
             "app-dir": ".Build",
-            "version": "3.0.1",
+            "version": "3.0.2",
             "Package": {
                 "providesPackages": {}
             }
