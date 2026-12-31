@@ -19,6 +19,16 @@ from:
 
 It even redirects incoming URLs with a trailing slash to the same URL without one.
 
+## Installation
+
+Install the extension via composer:
+
+```bash
+composer req b13/de-slash
+```
+
+De-Slash supports TYPO3 v13.4 and v14.3.
+
 ## Configuration
 
 Install the extension and ensure that all your site configuration bases for languages do NOT have a trailing slash.
